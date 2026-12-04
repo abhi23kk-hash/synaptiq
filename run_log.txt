@@ -274,3 +274,4 @@
 [2026-11-28 17:06:22] Processed: SoK: When FL Clients Cannot Train -- Delegated Federated Learning for IoT
 [2026-11-29 10:44:59] Processed: Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models
 [2026-11-30 11:58:22] Processed: A Boltzmann Kernel for Discrete Diffusion: How Locality and Equivariance Explain Creativity
+[2026-12-04 03:24:14] Processed: Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks
