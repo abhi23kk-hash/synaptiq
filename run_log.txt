@@ -276,3 +276,4 @@
 [2026-11-30 11:58:22] Processed: A Boltzmann Kernel for Discrete Diffusion: How Locality and Equivariance Explain Creativity
 [2026-12-04 03:24:14] Processed: Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks
 [2026-12-04 03:26:54] Processed: BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation
+[2026-12-04 03:32:48] Processed: Counterexample-Aware Influence Routing for Budgeted LLM Reasoning
