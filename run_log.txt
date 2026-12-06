@@ -278,3 +278,4 @@
 [2026-12-04 03:26:54] Processed: BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation
 [2026-12-04 03:32:48] Processed: Counterexample-Aware Influence Routing for Budgeted LLM Reasoning
 [2026-12-04 17:17:37] Processed: What Do Code Judges Add Beyond Public Tests and Generator Priors?
+[2026-12-06 10:39:14] Processed: Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters
