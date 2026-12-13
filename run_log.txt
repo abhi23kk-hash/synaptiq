@@ -286,3 +286,4 @@
 [2026-12-12 01:48:06] Processed: A Protocol-Based XAI Framework for 5G Intrusion Detection
 [2026-12-13 16:20:02] Processed: Cauchy-Riemann Regularization for Extrapolation and Structured Representations
 [2026-12-13 16:22:24] Processed: Which Rules Govern Which Actions: Specification Modeling of Agent Skills
+[2026-12-13 16:29:27] Processed: Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner
