@@ -284,3 +284,4 @@
 [2026-12-09 23:38:46] Processed: Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation
 [2026-12-11 18:28:13] Processed: AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems
 [2026-12-12 01:48:06] Processed: A Protocol-Based XAI Framework for 5G Intrusion Detection
+[2026-12-13 16:20:02] Processed: Cauchy-Riemann Regularization for Extrapolation and Structured Representations
