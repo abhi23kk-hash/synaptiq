@@ -289,3 +289,4 @@
 [2026-12-13 16:29:27] Processed: Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner
 [2026-12-13 16:39:28] Processed: GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits
 [2026-12-14 00:00:40] Processed: LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11
+[2026-12-15 05:31:11] Processed: Correcting Errors, Correctly: Certified Robustness for Error-Correcting Output Codes
