@@ -292,3 +292,4 @@
 [2026-12-15 05:31:11] Processed: Correcting Errors, Correctly: Certified Robustness for Error-Correcting Output Codes
 [2026-12-15 05:36:28] Processed: Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models
 [2026-12-15 05:41:40] Processed: TransFont: Learning Transparent Typography from a Single Example with Controllable Boundary Stylization
+[2026-12-15 21:55:40] Processed: Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models
