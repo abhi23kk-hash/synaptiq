@@ -297,3 +297,4 @@
 [2026-12-17 08:47:19] Processed: AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents
 [2026-12-17 08:55:02] Processed: Cross-Client Skill Poisoning in Federated Agent Systems
 [2026-12-17 09:01:26] Processed: Quantum Position-Verification in the Plane
+[2026-12-17 09:03:37] Processed: Scaling Commonsense Test Oracles: Automatically Mining Testing Commonsense from Mobile App Bug Reports
