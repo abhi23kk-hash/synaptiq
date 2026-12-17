@@ -295,3 +295,4 @@
 [2026-12-15 21:55:40] Processed: Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models
 [2026-12-17 08:40:36] Processed: Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control
 [2026-12-17 08:47:19] Processed: AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents
+[2026-12-17 08:55:02] Processed: Cross-Client Skill Poisoning in Federated Agent Systems
