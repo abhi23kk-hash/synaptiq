@@ -300,3 +300,4 @@
 [2026-12-17 09:03:37] Processed: Scaling Commonsense Test Oracles: Automatically Mining Testing Commonsense from Mobile App Bug Reports
 [2026-12-19 08:15:11] Processed: Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking
 [2026-12-19 14:28:51] Processed: Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs
+[2026-12-19 14:33:07] Processed: AI-Assisted Software as a Medical Device (SaMD) Development with MAEA
