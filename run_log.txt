@@ -303,3 +303,4 @@
 [2026-12-19 14:33:07] Processed: AI-Assisted Software as a Medical Device (SaMD) Development with MAEA
 [2026-12-21 09:18:59] Processed: WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
 [2026-12-21 09:27:00] Processed: Beyond Physical Feasibility: Choquet-Calibrated Behavioral Admissibility for Constrained Diffusion Planning
+[2026-12-21 09:36:48] Processed: Easy Scaling with Batched Transformers
