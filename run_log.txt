@@ -305,3 +305,4 @@
 [2026-12-21 09:27:00] Processed: Beyond Physical Feasibility: Choquet-Calibrated Behavioral Admissibility for Constrained Diffusion Planning
 [2026-12-21 09:36:48] Processed: Easy Scaling with Batched Transformers
 [2026-12-21 09:45:39] Processed: GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text
+[2026-12-21 09:50:18] Processed: CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks
