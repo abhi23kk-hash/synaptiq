@@ -308,3 +308,4 @@
 [2026-12-21 09:50:18] Processed: CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks
 [2026-12-21 18:07:07] Processed: Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters
 [2026-12-23 08:56:55] Processed: Same Advisory, Different Answer: Encoding Equivalence Failures in OSV Vulnerability Consumers
+[2026-12-24 09:04:42] Processed: Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions
