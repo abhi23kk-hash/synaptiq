@@ -310,3 +310,4 @@
 [2026-12-23 08:56:55] Processed: Same Advisory, Different Answer: Encoding Equivalence Failures in OSV Vulnerability Consumers
 [2026-12-24 09:04:42] Processed: Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions
 [2026-12-26 08:51:59] Processed: Evolving Agent Expertise from Conversational Feedback
+[2026-12-26 08:55:43] Processed: GeoMo: Geometry Is Enough for Camera-Motion Recognition
