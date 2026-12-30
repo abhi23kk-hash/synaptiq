@@ -313,3 +313,4 @@
 [2026-12-26 08:55:43] Processed: GeoMo: Geometry Is Enough for Camera-Motion Recognition
 [2026-12-26 15:06:23] Processed: A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing
 [2026-12-27 15:33:24] Processed: Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions
+[2026-12-30 16:25:58] Processed: Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention
