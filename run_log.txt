@@ -316,3 +316,4 @@
 [2026-12-30 16:25:58] Processed: Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention
 [2026-12-31 09:40:05] Processed: LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier
 [2026-12-31 16:39:16] Processed: RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation
+[2027-01-02 09:26:01] Processed: Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant
